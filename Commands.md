@@ -1,4 +1,6 @@
 Here is a list of commands that the server will handle:
-* `/addproject <projectName>`
-* `/checkin <projectName>`
-* `/checkout`
+* `/addproject <projectname>` Adds a new project identified by <projectname>.
+* `/checkin <projectname>` Checks in the user and sets <projectname> as the active project. If no project is specified, the active project will be logged as "other".
+* `/checkout` Checks out the user and sets the any active project to inactive.
+* `/addteam <teamname>`
+* `/addmember <teamname> <username>`
