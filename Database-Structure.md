@@ -1,1 +1,1 @@
-![db structure](https://files.slack.com/files-pri/TM1TFDZH8-FNENM492R/timecheckdb.png)
+![](https://imgur.com/P08Wbbo)
