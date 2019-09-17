@@ -9,3 +9,5 @@ Here is a list of commands that the server will handle:
 * `/addteam <teamname>` - Creates a new team identified by `<teamname>`.
 
 * `/addmember <teamname> <username>` - Adds a member identified by `<username>` to the team identified by `<teamname>`.
+
+* `/time <projectname>` - shows how much time you have spent on a project specified by `<projectname>`, if no project is specified, it shows how much time you have spent in the current session.
