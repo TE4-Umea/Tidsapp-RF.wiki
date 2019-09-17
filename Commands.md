@@ -1,16 +1,20 @@
 Here is a list of commands that the server will handle:
 
+### Project
+
 * `/project add <projectname>` - Adds a new project identified by `<projectname>`.
 
 * `/project remove <projectname>` - Removes a project identified by `<projectname>`.
+
+### Check in / Check out
 
 * `/check in <projectname>` - Checks in the user and sets `<projectname>` as the active project. If no `<projectname>` is specified, the active project will be logged as "other".
 
 * `/check out` - Checks out the user and sets any active project to inactive.
 
-* `/time <projectname>` - shows how much time you have spent on a project specified by `<projectname>`, if no project is specified, it shows how much time you have spent in the current session.
+* `/check time <projectname>` - shows how much time you have spent on a project specified by `<projectname>`, if no project is specified, it shows how much time you have spent in the current session.
 
-* `/active` - shows the current active project.
+* `/check active` - shows the current active project.
 
 ### Teams
 
