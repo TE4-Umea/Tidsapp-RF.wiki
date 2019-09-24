@@ -1,1 +1,1 @@
-[![Databas :)](https://i.imgur.com/LRwMO12.png)](google.com)
+![Databas :)](https://i.imgur.com/LRwMO12.png)
