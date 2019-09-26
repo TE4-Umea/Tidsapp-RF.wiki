@@ -1,5 +1,7 @@
 Here is a list of commands that the server will handle:
 
+* `/rf-help` - Wiews a list of all commands.
+
 ### Project
 
 * `/rf-projectadd <projectname>` - Adds a new project identified by `<projectname>`.
